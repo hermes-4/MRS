@@ -2,11 +2,8 @@
 
 This is a movie recommendation system built using the **Apriori algorithm** and **Streamlit**. It suggests movies based on patterns in user preferences using association rule learning.
 
----
+
 ## 🚀 Demo
-
-
-
 👉 [**View the Live App**](https://movie-recommender-h4.streamlit.app/)
 
 ---
@@ -18,7 +15,7 @@ This is a movie recommendation system built using the **Apriori algorithm** and 
 - Built with Streamlit for an interactive web interface
 - Uses Market Basket Analysis on movie ratings data
 
----
+
 
 ## 🛠️ Setup Instructions
 
